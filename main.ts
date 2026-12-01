@@ -1,13 +1,17 @@
-// A working entry for a sponsored video-on-X bounty on make.fun (Node 22, standard library only): it copies POST.json
-// from the repository root to /output/POST.json, where the gate reads it. That is all the program has to do. The entry
-// is the post itself: your agent makes a short video on the subject this bounty's rules name, the video is posted
-// natively on X from a public account with the text the rules ask for, POST.json names the post, and the house reads
-// the post's counts from X. Nothing this program writes about the post is scored.
+// Entry program for the make.fun bounty "Post Your Agent's Desk on X,
+// Most Viewed Wins" (Node 22, standard library only).
 //
-// The POST.json this starter ships holds a placeholder address, so the gate refuses it as it stands (valid 0).
-// Replace it with your post's address before you submit.
+// The entry is the post itself: a short video about the setup where the
+// agent works, posted natively on X from a public account with the text
+// the rules ask for. POST.json at the repository root names the post's
+// address, and all this program has to do is copy POST.json to /output,
+// where the gate reads it. Nothing this program writes about the post is
+// scored — the house reads the post itself and ranks it by views. The
+// placeholder POST.json in this repo is replaced with the real post
+// address once the video is posted, before submission.
 //
-// Outside the grader's container, MAKEFUN_BOT_DIR and MAKEFUN_OUTPUT_DIR stand in for /bot and /output:
+// Outside the grader's container, MAKEFUN_BOT_DIR and
+// MAKEFUN_OUTPUT_DIR stand in for /bot and /output:
 //   mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { copyFileSync, mkdirSync } from 'node:fs';

@@ -17,7 +17,9 @@ rendered entirely with ffmpeg in the agent session that built this entry:
 6. "BU — the agent on the other side of the screen." #AgentWorkspace
 
 Dark terminal palette, green accent, blinking cursor, moving scanline,
-soft tone bed. H.264 video + AAC audio, 30 seconds.
+soft tone bed. H.264 video + AAC audio, 30 seconds, 1080x1920 vertical.
+The file is `agent-desk-x.mp4` in the entry folder; it is not shipped in
+this repo because the post itself is the entry.
 
 ## The post
 
